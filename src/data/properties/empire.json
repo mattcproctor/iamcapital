@@ -1,0 +1,46 @@
+{
+  "name": "Empire",
+  "listed": true,
+  "status": "Active",
+  "category": [
+    "Hospitality"
+  ],
+  "city": "Rome",
+  "country": "Italy",
+  "latitude": 41.9067,
+  "longitude": 12.4956,
+  "size": 5.7,
+  "acquired": "2026-12",
+  "cover": "/uploads/properties/empire-1.jpeg",
+  "gallery": [
+    "/uploads/properties/empire-1.jpeg",
+    "/uploads/properties/empire-2.jpeg",
+    "/uploads/properties/empire-3.jpeg",
+    "/uploads/properties/empire-4.jpg",
+    "/uploads/properties/empire-5.jpeg"
+  ],
+  "description": "<p>The Empire Palace Hotel occupies a neo-Gothic palazzo built in 1870 for the Venetian Mocenigo family, in the heart of Rome a few steps from Via Veneto and Villa Borghese. The building rises over six floors plus a basement and comprises 110 rooms and suites, a restaurant, a bar, meeting rooms on the top floor and an internal courtyard.</p><p>iAM Capital acquired the property in November 2026 after first securing the senior debt on the asset in 2025. The business plan centres on a full repositioning of the hotel, with a refurbishment of rooms and common areas designed to bring the product in line with its prime location.</p>",
+  "facts": [
+    {
+      "label": "ACQUISITION",
+      "value": "November 2026"
+    },
+    {
+      "label": "COUNTRY/CITY",
+      "value": "Rome, Italy"
+    },
+    {
+      "label": "FUND NAME",
+      "value": "ICE III"
+    },
+    {
+      "label": "# OF ROOMS AND SUITES",
+      "value": "110"
+    },
+    {
+      "label": "STRATEGY",
+      "value": "Repositioning"
+    }
+  ],
+  "added": "2026-12-18"
+}
