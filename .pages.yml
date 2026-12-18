@@ -86,9 +86,7 @@ content:
     type: collection
     path: src/data/properties
     format: json
-    filename:
-      template: "{primary}.json"
-      field: create
+    filename: "{primary}.json"
     view:
       primary: name
       fields: [name, status, city, acquired]
@@ -101,7 +99,7 @@ content:
         label: Name
         type: string
         required: true
-        description: The page heading and the name on the map, e.g. "Castel Porrona". When you create a property, the file name under it becomes the page's web address (castel-porrona → iamcapital.com/castel-porrona/); it can't be changed later.
+        description: The page heading and the name on the map, e.g. "Castel Porrona". When you create a property, the name also sets the page's web address (Castel Porrona → iamcapital.com/castel-porrona/), which can't be changed later, so check the spelling before the first save.
       - name: listed
         label: Show on the Investments map and list
         type: boolean
